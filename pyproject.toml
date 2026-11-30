@@ -3,7 +3,7 @@ name = "autonomous-integration-demo"
 version = "0.1.0"
 description = "Synthetic project for autonomous coding demonstration"
 requires-python = ">=3.10"
-dependencies = []
+dependencies = ["fastapi>=0.100.0", "pydantic>=2.0.0", "uvicorn>=0.23.0"]
 
 [project.optional-dependencies]
 test = ["pytest>=7.0.0", "pytest-cov>=4.0.0"]
