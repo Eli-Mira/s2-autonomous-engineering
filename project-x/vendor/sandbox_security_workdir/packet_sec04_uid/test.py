@@ -1,0 +1,1 @@
+import os; print(f'UID={os.getuid()} GID={os.getgid()}')

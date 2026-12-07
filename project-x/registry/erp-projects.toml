@@ -1,0 +1,9 @@
+# Project X registry — READ-ONLY sources. Aggregator must never write here.
+# Paths are POSIX (WSL). board_dir is the managed ERP repo: read-only.
+
+[[projects]]
+name = "erp"
+board_dir = "/mnt/d/Projects/ERP-Orchestration/ElsebaeyPharma"
+board_files = ["BOARD_STATUS.md", "STATE.md", "FEATURE_MATRIX.md", "PROGRESS_DAILY.md"]
+worktree = "/mnt/d/Projects/ERPWorktrees/erp-i1-20261026"
+priority = 1

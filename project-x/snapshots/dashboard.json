@@ -1,0 +1,112 @@
+{
+  "generated_at_utc": "2026-12-07T03:56:26.004203+00:00",
+  "registry": "/mnt/d/Projects/project-x/registry/erp-projects.toml",
+  "projects": [
+    {
+      "name": "erp",
+      "priority": 1,
+      "board_dir": "/mnt/d/Projects/ERP-Orchestration/ElsebaeyPharma",
+      "board_files": [
+        {
+          "path": "/mnt/d/Projects/ERP-Orchestration/ElsebaeyPharma/BOARD_STATUS.md",
+          "sha256": "50777dfbe259b32bbd5a222f775d8a03fbe9d70092fdd3d057a2a1fbe87bdcae",
+          "size_bytes": 52787,
+          "mtime_utc": "2026-12-05T02:32:02.071315+00:00",
+          "lines": 398,
+          "heuristic_first_fraction": {
+            "done": 1291,
+            "total": 1291
+          }
+        },
+        {
+          "path": "/mnt/d/Projects/ERP-Orchestration/ElsebaeyPharma/STATE.md",
+          "sha256": "547f872de26aee832e9709d49b23d2a683ebfd3be1f5d3232554b45adf8f9b26",
+          "size_bytes": 30424,
+          "mtime_utc": "2026-12-05T02:32:02.107710+00:00",
+          "lines": 147,
+          "heuristic_first_fraction": {
+            "done": 22,
+            "total": 28
+          }
+        },
+        {
+          "path": "/mnt/d/Projects/ERP-Orchestration/ElsebaeyPharma/FEATURE_MATRIX.md",
+          "sha256": "566d23aabcfeb96abdb61dfdad6725199c7dfd8b94c04330cdadc327f7b4f969",
+          "size_bytes": 26625,
+          "mtime_utc": "2026-12-05T02:32:02.083854+00:00",
+          "lines": 144,
+          "heuristic_first_fraction": {
+            "done": 1121,
+            "total": 1121
+          }
+        },
+        {
+          "path": "/mnt/d/Projects/ERP-Orchestration/ElsebaeyPharma/PROGRESS_DAILY.md",
+          "sha256": "0cc4c193ef5624e91757fa04d6f1dca43c55b133dafb8db7e7c3e262bb259506",
+          "size_bytes": 56780,
+          "mtime_utc": "2026-12-05T02:32:02.095702+00:00",
+          "lines": 628,
+          "heuristic_first_fraction": {
+            "done": 22,
+            "total": 28
+          }
+        }
+      ],
+      "git": {
+        "path": "/mnt/d/Projects/ERP-Orchestration/ElsebaeyPharma",
+        "branch": "prod-ready/tooling-20261115",
+        "head": "34716341 Tooling fixes: node_modules removed, versions upgraded, hadolint/squawk binaries, pg_dump via Docker, quality gate Python entrypoint, negative controls, TOOLS_READY/MANIFEST updated, workflow",
+        "dirty_count": 106
+      },
+      "worktree_git": {
+        "path": "/mnt/d/Projects/ERPWorktrees/erp-i1-20261026",
+        "branch": null,
+        "branch_error": "fatal: not a git repository: /mnt/d/Projects/ERPWorktrees/erp-i1-20261026/C:/Desktop/Huge system/.git/worktrees/erp-i1-20261026",
+        "head": null,
+        "head_error": "fatal: not a git repository: /mnt/d/Projects/ERPWorktrees/erp-i1-20261026/C:/Desktop/Huge system/.git/worktrees/erp-i1-20261026",
+        "dirty_count": null,
+        "dirty_count_error": "fatal: not a git repository: /mnt/d/Projects/ERPWorktrees/erp-i1-20261026/C:/Desktop/Huge system/.git/worktrees/erp-i1-20261026"
+      }
+    }
+  ],
+  "s2": {
+    "model_routes": {
+      "opencode/mimo-v2.6-flash-free": {
+        "status": "available",
+        "failures": 0,
+        "cooldown": false,
+        "live": false
+      },
+      "opencode/nemotron-3-ultra-free": {
+        "status": "available",
+        "failures": 0,
+        "cooldown": false,
+        "live": false
+      },
+      "opencode/deepseek-v4.1-flash-free": {
+        "status": "available",
+        "failures": 0,
+        "cooldown": false,
+        "live": false
+      },
+      "opencode/glm-5.3-flash-free": {
+        "status": "unavailable_access",
+        "failures": 0,
+        "cooldown": false,
+        "live": false
+      }
+    },
+    "skills_discovered": 466,
+    "opencode_binary": "/home/EliLain/.opencode/bin/opencode",
+    "qualified_versions": [
+      "opencode v2.1.2"
+    ],
+    "opencode_on_path": "/home/EliLain/.opencode/bin/opencode",
+    "opencode_installed_version": "opencode v2.4.5"
+  },
+  "opencode_qualified": false,
+  "findings": [
+    "OpenCode 'opencode v2.4.5' is NOT in S2 qualified versions ['opencode v2.1.2'] — unqualified pending a fresh canary (see HANDOFF §5).",
+    "All S2 model routes are simulated (is_live=False); snapshot labels them as such."
+  ]
+}

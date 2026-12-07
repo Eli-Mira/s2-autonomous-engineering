@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+vendor/s2/output/
+vendor/s2/task_store/
+vendor/s2/job_store/
+vendor/s2/.git/
+.env
+
+.sandbox-work/
+vendor/s2/isolation/wheels/
